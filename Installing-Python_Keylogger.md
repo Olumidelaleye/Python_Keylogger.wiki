@@ -1,5 +1,8 @@
 Installation
 
-Clone it: https://github.com/Olumidelaleye/Python_Keylogger.git
+git clone https://github.com/Olumidelaleye/Python_Keylogger.git
 
-Run it: Python_Keylogger.py
+cd Python_Keylogger.git
+
+python_keylogger main.py
+
