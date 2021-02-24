@@ -4,6 +4,6 @@
 
 **Getting Started**
 
-* [Installing pynut](https://github.com/Olumidelaleye/Python_Keylogger/wiki/Installing-necessary-Modules)
-* [Implement the Keylogger in Python](https://github.com/Olumidelaleye/Python_Keylogger/blob/main/Keylogger.py)
+* [Installing Necessary Modules](https://github.com/Olumidelaleye/Python_Keylogger/wiki/Installing-necessary-Modules)
+* [Installing Python_Keylogger] (https://github.com/Olumidelaleye/Python_Keylogger/blob/main/Keylogger.py)
 * [License](https://github.com/Olumidelaleye/Python_Keylogger/blob/main/LICENSE)
